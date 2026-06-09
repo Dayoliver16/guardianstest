@@ -1,0 +1,18 @@
+
+    <section class="eventos-banco">
+        <h1>EVENTOS</h1>
+
+        <table border="1">
+            <tr>
+                <th>Titulo</th>
+                <th>Data Evento</th>
+                <th>Cidade</th>
+            </tr>
+
+            <tr th:each="eventos : ${eventosInicial}">
+                <td th:text="${eventos.titulo}"></td>
+                <td th:text="${eventos.data_evento}"></td>
+                <td th:text="${eventos.cidade}"></td>
+            </tr>
+        </table>
+    </section>

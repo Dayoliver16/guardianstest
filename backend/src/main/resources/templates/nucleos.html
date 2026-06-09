@@ -1,0 +1,17 @@
+    <section class="eventos-banco">
+        <h1>EVENTOS</h1>
+
+        <table border="1">
+            <tr>
+                <th>Titulo</th>
+                <th>Data Evento</th>
+                <th>Cidade</th>
+            </tr>
+
+            <tr th:each="nucleos : ${nucleosLista}">
+                <td th:text="${nucleos.nome}"></td>
+                <td th:text="${nucleos.coordenadores}"></td>
+                <td th:text="${nucleos.orientadores}"></td>
+            </tr>
+        </table>
+    </section>

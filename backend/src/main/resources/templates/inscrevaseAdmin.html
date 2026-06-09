@@ -1,0 +1,25 @@
+<section class="feedback-banco">
+    <h1>FEEDBACKS</h1>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>UF</th>
+            <th>Cidade</th>
+            <th>Texto</th>
+            <th>Data Criação</th>
+        </tr>
+
+        <tr th:each="feedback : ${feedback}">
+            <td th:text="${feedback.id}"></td>
+            <td th:text="${feedback.nome}"></td>
+            <td th:text="${feedback.email}"></td>
+            <td th:text="${feedback.uf}"></td>
+            <td th:text="${feedback.cidade}"></td>
+            <td th:text="${feedback.texto}"></td>
+            <td th:text="${feedback.data_criacao}"></td>
+        </tr>
+    </table>
+</section>

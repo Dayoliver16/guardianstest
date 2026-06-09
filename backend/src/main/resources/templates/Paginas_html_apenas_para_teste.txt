@@ -1,0 +1,3 @@
+Você não leu?
+Como escrito no titulo as páginas em html presentes nesta pasta foram utilizadas apenas para testes de rota.
+Não condiz com o produto final.

@@ -1,0 +1,41 @@
+    <section class="eventos-banco">
+        <h1>EVENTOS</h1>
+
+        <table border="1">
+            <tr>
+                <th>Grupo</th>
+                <th>Imagem</th>
+                <th>Data</th>
+            </tr>
+
+            <tr th:each="galeria : ${galeria}">
+                <td th:text="${galeria.grupo}"></td>
+                <td th:text="${galeria.url_imagem}"></td>
+                <td th:text="${galeria.data_atual}"></td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="material-banco">
+    <h1>MATERIAIS DIDÁTICOS</h1>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>URL Imagem</th>
+            <th>Fonte</th>
+            <th>Data Publicação</th>
+            <th>Link Download</th>
+        </tr>
+
+        <tr th:each="material : ${materialDidatico}">
+            <td th:text="${material.id}"></td>
+            <td th:text="${material.titulo}"></td>
+            <td th:text="${material.url_imagem}"></td>
+            <td th:text="${material.fonte}"></td>
+            <td th:text="${material.data_publicacao}"></td>
+            <td th:text="${material.link_download}"></td>
+        </tr>
+    </table>
+</section>

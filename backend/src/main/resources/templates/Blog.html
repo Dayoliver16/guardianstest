@@ -1,0 +1,52 @@
+    <section class="eventos-banco">
+        <h1>EVENTOS</h1>
+
+        <table border="1">
+            <tr>
+                <th>Titulo</th>
+                <th>Data Evento</th>
+                <th>Cidade</th>
+            </tr>
+
+            <tr th:each="eventos : ${eventosInicial}">
+                <td th:text="${eventos.titulo}"></td>
+                <td th:text="${eventos.data_evento}"></td>
+                <td th:text="${eventos.cidade}"></td>
+            </tr>
+        </table>
+    </section>
+
+
+<section class="blog-banco">
+    <h1>POSTAGENS DO BLOG</h1>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Legenda</th>
+            <th>Texto</th>
+            <th>Imagem 1</th>
+            <th>Imagem 2</th>
+            <th>Vídeo</th>
+            <th>Autor</th>
+            <th>Data</th>
+            <th>Categoria</th>
+            <th>Slug</th>
+        </tr>
+
+        <tr th:each="post : ${posts}">
+            <td th:text="${post.id}"></td>
+            <td th:text="${post.titulo}"></td>
+            <td th:text="${post.legenda}"></td>
+            <td th:text="${post.texto}"></td>
+            <td th:text="${post.id_imagem1}"></td>
+            <td th:text="${post.id_imagem2}"></td>
+            <td th:text="${post.id_video}"></td>
+            <td th:text="${post.autor}"></td>
+            <td th:text="${post.data_publicacao}"></td>
+            <td th:text="${post.categoria}"></td>
+            <td th:text="${post.slug_url}"></td>
+        </tr>
+    </table>
+</section>

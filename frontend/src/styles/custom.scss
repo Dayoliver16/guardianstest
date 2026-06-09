@@ -1,0 +1,791 @@
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import "bootstrap/scss/bootstrap";
+
+/* Montaser Arabic*/
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat.Thin250.otf');
+    font-weight: 250;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat.Light300.otf');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat.Regular400.otf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat.SemiBold600.otf');
+    font-weight: 600;
+    font-style: normal;
+}
+/* Glacial Indifference*/
+@font-face {
+    font-family: 'Glacial';
+    src: url('../fonts/Glacial.Regular.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Glacial';
+    src: url('../fonts/Glacial.Bold.otf');
+    font-weight: bold;
+    font-style: normal;
+}
+/* ===== MENU E RODAPÉ ===== */
+header{
+    top: 0;
+    display: flex;
+    position:sticky ;
+    z-index: 5;
+    a{
+        text-decoration: none;
+        color: #5b289e;
+        font-weight: bold;
+    }
+    a:hover{
+        color: #ba9de0;
+    }
+}
+.titulo-site{
+    background-color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    height: 100%;
+    position: fixed;
+    position: absolute;
+    position: relative;
+    z-index: 4;
+    box-shadow: 0 0 0.5vw #12419212;
+    padding: 0.5%;
+    img{
+        margin: auto;
+        margin-right: 4vw;
+        align-self: center;
+        height: 10vw;
+        min-height: 80%;
+    }
+    section{
+        margin: auto;
+        margin-left: -3vw;
+        text-align:start;
+
+        /*TIVE QUE SEPARAR SEU H1 DO H2*/
+        h1{
+            margin-top: 0;
+            text-align: center;
+            margin-bottom: 0; /*APROXIMEI AS DUAS FRASES*/
+            letter-spacing: 9%; /*ADICIONEI UM ESPAÇO NAS LETRAS DO NOME DO PROJETO*/
+            color: #8e6db5; /*ADICIONEI A COR DA LOGO*/
+            font-family: 'Montserrat'; /*ADICIONEI A FONTE OFICIAL DA LOGO*/
+            font-weight: 600;
+            font-style: normal;
+        }
+        h2{
+            margin-bottom: 0;
+            text-align: center;
+            margin-top: 0; /*APROXIMEI AS DUAS FRASES*/
+            font-weight: 300; /*DEIXEI A LETRA COM DESTAQUE MENOR QUE A DE CIMA*/
+            color: #5b289e;
+        }
+    }
+}
+#menu{
+    width: 100%;
+    background-color: #FFFFFF;
+    position: fixed;
+    z-index: 3;
+    box-shadow: 0 1 0.5vw #12419212;
+    display: grid;
+    grid-template-columns: 1fr 50fr;
+    align-items: center;
+    align-content: center;
+    ul{
+        height: 2vw;
+        text-align: center;
+        align-content: center;
+        list-style: none;
+        width: 100%;
+        margin-left: -100px;
+        margin-right: 100px;
+        li{
+            display: inline-block;
+            padding-left: 2.5%;
+            padding-right: 2.5%;
+            font-family: 'Glacial';
+        }
+    }
+    #logo{
+        height: 80px;
+        align-items: center;
+        opacity: 0;
+        transition: 0.3s;
+    }
+    #logo.ativo{
+        opacity: 1;
+    }
+}
+.pagina-atual{
+    color: #ba9de0; /*PRA OPÇÃO DO MENU REFERENTE A PAGINA ATUAL ESTAR EM COR DIFERENTE*/
+}
+#rodape{
+    background-color: #8e6fb3;
+    box-shadow: 0 0 0.5vw #12419241;
+        font-family: 'Glacial'; /*ADICIONEI A FONTE DO PROJETO*/
+    h4{
+        margin: 0;
+        color: #ffffff;
+        text-align: center;
+        align-content: center;
+        padding: 0.3%;
+        img{
+            padding-top: 1%;
+            width: 40%;
+            align-items: center;
+        }
+    }
+    .listra{
+        background-color: #8263a4;
+        padding: 0.5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    section{
+        display: grid;
+        grid-template-columns: 1fr 0.5fr 1fr;
+        padding: 0.8%;
+        img{
+            margin: auto;
+            margin-right: 4vw;
+            align-self: center;
+            height: 10vw;
+            min-height: 80%;
+        }
+        h2{
+            text-align: left;
+            color: #ffffff;
+            margin-bottom: -0.1vw;
+        }
+        a{
+            text-decoration: none;
+            color: #dbd4e1;
+        }
+        a:hover{
+            color: #FFFFFF;
+        }
+        ul{
+            text-align: left;
+            list-style: none;
+            hr{
+                color: #ffffff;
+                border-style: solid;
+                margin-left: 0;
+                width: 1.9vw;
+                box-shadow: 0 0 10px #3c66a02d;
+            }
+            li{
+                padding-bottom: 0.7%;
+                display:flex;
+            }
+            #icon-rodape{
+                margin-left: 0.1vw;
+                margin-right: 0.5vw;
+                height: 1.5vw;
+                min-height: 1vw;
+            }
+        }
+    }
+}
+
+/* ===== ELEMENTOS BASE ===== */
+body {
+    background-color: #e9f1fa;
+    font-size: 120%;
+    font-family: 'Glacial';
+    margin: auto;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Glacial';
+    color: #5b289e;
+    margin-bottom: 5%;
+}
+
+/* ===== BANNER ROTATIVO (CARROSSEL) ===== */
+/* Container principal */
+.container {
+    width: 81vw;
+    max-width: 81vw;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0;
+}
+
+.carousel {
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000055;
+    width: 100%;
+    position: relative;
+}
+
+/* Cada slide */
+.carousel-item {
+    width: 100%;
+    height: 30vw;
+    min-width: 100%;
+    min-height: 350px;
+    position: relative;
+    background-color: #5b289e;   /* fundo roxo (sua solução) */
+    transition: transform 1.5s ease-in-out;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.5;                 /* sua solução */
+}
+
+/* Link que envolve imagem e legenda */
+.link-banner {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.link-banner:hover img {
+    filter: brightness(1.05);
+    transition: filter 0.3s ease;
+}
+
+/* Legendas */
+.carousel-caption {
+    z-index: 10 !important;
+    position: absolute;
+    bottom: 200px;
+    pointer-events: auto;
+}
+
+.carousel-caption h5 {
+    font-size: 5rem !important;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.carousel-caption p {
+    font-size: 1.8rem !important;
+    color: #ffffff;
+}
+
+/* Indicadores (traços) */
+.carousel-indicators {
+    z-index: 100;
+    gap: 12px !important;
+    bottom: 20px !important;
+}
+
+.carousel-indicators button {
+    width: 30px !important;
+    height: 6px !important;
+    margin: 0 !important;
+    background-color: #ffffff88 !important;
+    border: none !important;
+    border-radius: 2px !important;
+    opacity: 1 !important;
+    transition: all 0.3s ease !important;
+}
+
+.carousel-indicators button.active {
+    background-color: #ffffff !important;
+    width: 50px !important;
+    transform: scale(1) !important;
+}
+
+/* Setas de navegação (laterais clicáveis) */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 15% !important;
+    height: 100% !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    opacity: 0;
+    transition: all 0.3s ease;
+    background: transparent !important;
+    z-index: 3;
+    box-shadow: none;
+}
+
+.carousel:hover .carousel-control-prev,
+.carousel:hover .carousel-control-next {
+    opacity: 1 !important;
+}
+
+.carousel-control-prev:hover {
+    background: linear-gradient(to right, #00000099, transparent) !important;
+}
+
+.carousel-control-next:hover {
+    background: linear-gradient(to left, #00000099, transparent) !important;
+}
+
+.carousel-control-prev {
+    left: 0 !important;
+    right: auto !important;
+}
+
+.carousel-control-next {
+    right: 0 !important;
+    left: auto !important;
+}
+
+/* Ícones das setas (imagens personalizadas) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background: none !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+.carousel-control-prev img,
+.carousel-control-next img {
+    width: 80px !important;
+    height: 80px !important;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s ease !important;
+    opacity: 0 !important;
+}
+
+.carousel-control-prev img {
+    left: 15% !important;
+}
+
+.carousel-control-next img {
+    right: 15% !important;
+}
+
+.carousel-control-prev:hover img {
+    opacity: 0.2 !important;
+    transform: translateY(-50%) translateX(-15px) scale(1.1) !important;
+}
+
+.carousel-control-next:hover img {
+    opacity: 0.2 !important;
+    transform: translateY(-50%) translateX(15px) scale(1.1) !important;
+}
+
+/* Animações dos textos */
+.carousel-caption h5,
+.carousel-caption p {
+    opacity: 0;
+}
+
+.carousel-item.active .carousel-caption h5 {
+    animation: fadeInLeft 0.8s ease-out forwards !important;
+}
+
+.carousel-item.active .carousel-caption p {
+    animation: fadeInRight 0.8s ease-out forwards !important;
+}
+
+.carousel-item.active .carousel-caption h5,
+.carousel-item.active .carousel-caption p {
+    opacity: 1;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide de eventos (personalizado) */
+.lista-eventos {
+    display: flex !important;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 0;
+    text-align: left;
+    padding: 15px 20px;
+    min-width: 300px;
+    position: relative;
+}
+
+#slide-eventos h5 {
+    margin-top: 0 !important;
+    background: none !important;
+}
+
+.link-evento {
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+}
+
+.item-evento {
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+    width: 70%;
+}
+
+.item-evento:hover {
+    transform: translateX(5px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.titulo-evento {
+    font-size: 2rem !important;
+    color: #ffffff;
+    display: block;
+    margin-bottom: 0;
+}
+
+.data-evento {
+    margin-top: 0;
+    font-size: 1.3rem !important;
+    color: #ffffff;
+    display: block;
+    margin-left: 30px;
+}
+
+/* Ajuste de posição do slide de eventos */
+#slide-eventos {
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    bottom: auto !important;
+}
+
+.carousel-item.active #slide-eventos h5 {
+    animation: fadeInLeft 0.8s ease-out forwards !important;
+}
+
+.carousel-item.active #slide-eventos .lista-eventos {
+    animation: fadeInRight 0.8s ease-out forwards !important;
+}
+
+#slide-eventos h5,
+#slide-eventos .lista-eventos {
+    opacity: 0;
+}
+
+.carousel-item.active #slide-eventos h5,
+.carousel-item.active #slide-eventos .lista-eventos {
+    opacity: 1;
+}
+
+/* Responsividade do banner */
+@media (max-width: 768px) {
+    .container {
+        width: 90vw;
+        max-width: 90vw;
+    }
+
+    .carousel-item {
+        height: 50vw;
+        min-height: 250px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 15% !important;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 25px !important;
+        height: 25px !important;
+    }
+
+    .lista-eventos {
+        min-width: auto;
+        gap: 8px;
+        margin-top: 15px;
+    }
+
+    .titulo-evento {
+        font-size: 0.7rem;
+    }
+
+    .data-evento {
+        font-size: 0.6rem;
+    }
+
+    .item-evento {
+        padding: 5px 8px;
+    }
+}
+
+/* ===== SEÇÃO: SOBRE O PROJETO ===== */
+.previa-projeto {
+    margin-top: 6vh;
+    margin-bottom: 2vh;
+    text-align: center;
+    width: 100%;
+}
+
+#saiba-projeto {
+    align-content: center;
+}
+
+#saiba-projeto h1 {
+    font-weight: bold;
+}
+
+#saiba-projeto p {
+    text-align: justify;
+    padding: 0;
+    width: 30vw;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+}
+
+.sobre-projeto {
+    display: flex;
+    gap: 20px;
+    padding: 1.5%;
+    margin-left: 10vw;
+    margin-right: 10vw;
+    justify-content: center;
+}
+
+.sobre-projeto video {
+    padding: 0;
+    min-width: 30vw;
+    width: 50%;
+    height: 100%;
+    align-self: center;
+}
+
+button {
+    background-color: #5b289e;
+    box-shadow: 5px 5px 6px #5b289e22;
+    color: #ffffff;
+    font-weight: bold;
+    border-style: none;
+    padding: 2% 5%;
+    font-size: 120%;
+    font-weight: 500;
+}
+
+button:hover {
+    filter: brightness(80%);
+    transition: 0.4s;
+}
+
+/* ===== SEÇÃO: NÚCLEOS REGIONAIS ===== */
+/* ===== NÚCLEOS REGIONAIS ===== */
+.previa-nucleos {
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    background-color: #afcaf2;
+    width: 100%;
+    margin-bottom: 4%;
+}
+
+.texto {
+    text-align: center;
+    padding: 1.5%;
+    width: 30%;
+    margin-left: 10vw;
+}
+
+.texto h1 {
+    color: #5b289e;
+    font-weight: bold;
+    max-width: 15vw;
+}
+
+.texto p {
+    text-align: center;
+    color: #5b289e;
+    max-width: 19vw;
+    text-align: justify;
+}
+
+.carrossel-nucleos {
+    position: relative;
+    overflow: hidden;
+    width: 1100px;
+    min-width: 50%;
+    margin-right: 10vw;
+    padding: 10px 0;
+}
+
+.nucleos-conjunto {
+    display: flex;
+    width: 300%;
+    transition: margin-left 0.5s ease;
+}
+
+.nucleos-trio {
+    height: 100%;
+    display: flex;
+    width: 33.333%;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.nucleo-card {
+    flex: 33.333%;
+    max-width: 33.333%;
+    aspect-ratio: 3 / 3;
+    overflow: hidden;
+    position: relative;
+    text-decoration: none;
+    background-color: #e9f1fa;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+    transition: transform 0.2s ease;
+}
+
+.nucleo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: contrast(115%);
+}
+
+.nucleo-card:hover {
+    transform: scale(1.05);
+}
+
+.sigla {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 2vw;
+    font-weight: bold;
+    z-index: 5;
+    pointer-events: none;
+    transition: background-color 0.3s;
+    filter: drop-shadow(2px 2px 1px #00000099);
+    font-family: 'Montserrat';
+}
+
+#nucleo1:checked ~ .nucleos-conjunto {
+    margin-left: 0;
+}
+
+#nucleo2:checked ~ .nucleos-conjunto {
+    margin-left: -100%;
+}
+
+#nucleo3:checked ~ .nucleos-conjunto {
+    margin-left: -200%;
+}
+
+.setas-nucleos {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.seta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 5vh;
+    font-weight: bold;
+    pointer-events: auto;
+    transition: transform 0.2s ease;
+}
+
+.seta img {
+    width: 2vw;
+    height: auto;
+}
+
+.seta:hover {
+    filter: brightness(80%);
+    transform: scale(1.05);
+}
+input{
+    opacity: 0;
+    margin-top: 0;
+}
+/* ===== SEÇÃO: FAÇA SUA PARTE ===== */
+.facasuaparte {
+    display: flex;
+    gap: 4vw;
+}
+
+.linhaverde {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.linhaverde h1{
+    font-weight: bold;
+}
+.linhaverde p {
+    width: 25vw;
+    text-align: justify;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+}
+
+.facasuaparte img {
+    width: 20vw;
+    height: auto;
+}
